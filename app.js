@@ -17,7 +17,7 @@ import {
 } from "./src/ragPipeline.js";
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const MAX_CANDIDATES = 10;
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
